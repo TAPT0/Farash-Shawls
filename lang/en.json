@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "home": "Home",
+    "heritage": "Heritage",
+    "collection": "Collection",
+    "artisans": "Artisans",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Heritage Woven in Thread",
+      "subtitle": "Centuries of Kashmiri craftsmanship, now in Berlin",
+      "cta": "Explore the Collection"
+    },
+    "philosophy": {
+      "title": "A Living Tradition",
+      "text": "Every piece tells a story. From the looms of Kashmir to the discerning homes of Europe, we bring you textiles that embody generations of artistry, patience, and cultural heritage."
+    },
+    "featured": {
+      "title": "Featured",
+      "subtitle": "Curated for the connoisseur"
+    },
+    "craftsmanship": {
+      "title": "The Art of Patience",
+      "text": "Handwoven with time-honored techniques passed down through generations. Each textile represents 2-4 weeks of dedicated craftsmanship.",
+      "highlight_1": "Pure Pashmina",
+      "highlight_2": "Hand-Embroidery",
+      "highlight_3": "Natural Dyes"
+    }
+  },
+  "heritage": {
+    "hero": {
+      "title": "A Legacy of Excellence",
+      "subtitle": "From Kashmir to the World"
+    },
+    "history": {
+      "title": "Centuries of Mastery",
+      "text": "The art of Kashmiri textiles dates back to the 15th century, when Persian craftsmen brought their expertise to the region. Over centuries, local artisans refined these techniques, creating a unique fusion that became known worldwide for its exceptional quality and artistic merit."
+    },
+    "handloom": {
+      "title": "The Handloom Tradition",
+      "text": "Our artisans work on traditional handlooms, preserving techniques that have remained unchanged for generations. This slow, deliberate process ensures each piece carries the soul of its maker."
+    },
+    "filter_handloom": "Handloom Classics",
+    "export": {
+      "title": "International Excellence",
+      "text": "Kashmir textiles have graced royal courts and elite homes across Europe and Asia. Today, we continue this tradition, bringing export-quality craftsmanship to discerning collectors worldwide."
+    },
+    "collection": {
+      "title": "The Collection",
+      "subtitle": "Timeless elegance for modern connoisseur",
+      "filter_all": "All",
+      "filter_handloom": "Handloom Classics",
+      "categories": {
+        "shawls": "Shawls",
+        "stoles": "Stoles",
+        "pashmina": "Pashmina",
+        "limited": "Limited Editions"
+      },
+      "view_details": "View Details"
+    },
+    "view_details": "View Details"
+  },
+  "product": {
+    "title": "Emperor's Choice Shawl",
+    "fabric": "Fabric & Weave",
+    "fabric_details": "Pure Pashmina wool, handwoven on traditional looms. The intricate Sozni embroidery features 60-80 stitches per square centimeter.",
+    "origin": "Origin Story",
+    "origin_details": "Created in the ancient craft district of Srinagar, where our master artisan has practiced for 45 years.",
+    "care": "Care Instructions",
+    "care_details": "Dry clean only. Store in a cool, dry place away from direct sunlight. Handle with clean hands to preserve the natural oils.",
+    "request_details": "Request Details",
+    "enquire": "Enquire"
+  },
+  "artisans": {
+    "title": "The Hands Behind the Art",
+    "subtitle": "Where tradition meets dedication",
+    "artisan_1": {
+      "name": "Mohammad Yusuf",
+      "years": "Master Craftsman, 45 Years",
+      "quote": "Every thread has a story. Every stitch carries generations of knowledge."
+    },
+    "artisan_2": {
+      "name": "Fatima Bano",
+      "years": "Embroidery Artist, 32 Years",
+      "quote": "When I work, my grandmother works through me. This is how we keep our culture alive."
+    },
+    "process": {
+      "title": "The Process",
+      "step_1": "Spinning: Hand-spinning raw wool into fine threads",
+      "step_2": "Dyeing: Using natural dyes from plants and minerals",
+      "step_3": "Weaving: Handloom weaving over several weeks",
+      "step_4": "Embroidery: Intricate Sozni or Kani work"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "For enquiries and private viewings",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send Enquiry"
+    },
+    "contact_info": {
+      "email": "info@kashmirshawls.de",
+      "whatsapp": "+49 30 123456789",
+      "location": "Berlin, Germany"
+    },
+    "success": "Thank you for your enquiry. We will respond within 24 hours."
+  }
+}

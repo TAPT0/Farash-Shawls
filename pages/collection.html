@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore our collection of luxury Kashmiri shawls, stoles, pashmina, and limited edition textiles.">
+  <title>Collection — KashmirShawls</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="navbar-brand">KashmirShawls</a>
+      <div class="navbar-nav">
+        <a href="../index.html" class="navbar-link" data-i18n="nav.home">Home</a>
+        <a href="heritage.html" class="navbar-link" data-i18n="nav.heritage">Heritage</a>
+        <a href="collection.html" class="navbar-link" data-i18n="nav.collection">Collection</a>
+        <a href="artisans.html" class="navbar-link" data-i18n="nav.artisans">Artisans</a>
+        <a href="contact.html" class="navbar-link" data-i18n="nav.contact">Contact</a>
+      </div>
+      <button class="lang-switch" id="langSwitch">EN / DE</button>
+    </div>
+  </nav>
+
+  <header class="section text-center" style="padding: 8rem 0 6rem;">
+    <div class="container fade-in">
+      <h1 class="section-title" data-i18n="collection.title">The Collection</h1>
+      <p class="section-subtitle" data-i18n="collection.subtitle">Timeless elegance for the modern connoisseur</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="collection-filters">
+        <button class="filter-btn active" data-i18n="collection.filter_all" data-filter="all">All</button>
+        <button class="filter-btn" data-i18n="collection.categories.shawls" data-filter="shawls">Shawls</button>
+        <button class="filter-btn" data-i18n="collection.categories.stoles" data-filter="stoles">Stoles</button>
+        <button class="filter-btn" data-i18n="collection.categories.pashmina" data-filter="pashmina">Pashmina</button>
+        <button class="filter-btn" data-i18n="collection.categories.limited" data-filter="limited">Limited Editions</button>
+        <button class="filter-btn" data-i18n="filter.handloom" data-filter="handloom">Handloom Classics</button>
+      </div>
+
+      <div class="collection-grid">
+        <div class="featured-item fade-in" data-category="shawls" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Emperor's Choice Shawl</h3>
+            <p>Pure Pashmina with Sozni embroidery</p>
+          </div>
+        </div>
+
+        <div class="featured-item fade-in" data-category="stoles" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Royal Garden Stole</h3>
+            <p>Hand-embroidered floral motifs</p>
+          </div>
+        </div>
+
+        <div class="featured-item fade-in" data-category="pashmina" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Aurora Pashmina</h3>
+            <p>Natural dye in deep crimson</p>
+          </div>
+        </div>
+
+        <div class="featured-item fade-in" data-category="limited" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Heritage Edition Shawl</h3>
+            <p>One of twelve. Kani weave</p>
+          </div>
+        </div>
+
+        <div class="featured-item fade-in" data-category="shawls" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Mughal Elegance</h3>
+            <p>Classic paisley patterns</p>
+          </div>
+        </div>
+
+        <div class="featured-item fade-in" data-category="pashmina" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Velvet Touch</h3>
+            <p>Ultra-fine pashmina weave</p>
+          </div>
+        </div>
+
+        <div class="featured-item fade-in" data-category="limited" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Collector's Gem</h3>
+            <p>Ari work, gold thread accents</p>
+          </div>
+        </div>
+
+        <div class="featured-item fade-in" data-category="stoles" onclick="window.location.href='product.html'">
+          <div class="featured-image">✦</div>
+          <div class="featured-info">
+            <h3>Autumn Leaves</h3>
+            <p>Seasonal color palette</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 KashmirShawls · Berlin</p>
+    </div>
+  </footer>
+
+  <script src="../js/language.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const collectionItems = document.querySelectorAll('.collection-grid .featured-item');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          const filter = this.getAttribute('data-filter');
+
+          filterBtns.forEach(b => b.classList.remove('active'));
+          this.classList.add('active');
+
+          collectionItems.forEach(item => {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.style.opacity = '0';
+              item.style.transform = 'translateY(20px)';
+              setTimeout(() => {
+                item.style.display = 'block';
+                requestAnimationFrame(() => {
+                  item.style.transition = 'opacity 0.5s cubic-bezier(0.25, 0.1, 0.25, 1), transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1)';
+                  item.style.opacity = '1';
+                  item.style.transform = 'translateY(0)';
+                });
+              }, 300);
+            } else {
+              item.style.opacity = '0';
+              item.style.transform = 'translateY(-20px)';
+              setTimeout(() => {
+                item.style.display = 'none';
+              }, 500);
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

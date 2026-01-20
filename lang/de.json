@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "heritage": "Heritage",
+    "collection": "Kollektion",
+    "artisans": "Manufaktur",
+    "contact": "Kontakt"
+  },
+  "home": {
+    "hero": {
+      "title": "Ein Erbe, in Gold und Purpur gewoben",
+      "subtitle": "Jahrhunderte kaschmirischer Handwerkskunst — präsentiert in Berlin",
+      "cta": "Kollektion entdecken"
+    },
+    "philosophy": {
+      "title": "Eine lebendige Tradition",
+      "text": "Jedes Werkstück erzählt seine eigene Geschichte. Aus den Webstühlen des Kaschmirtals in die kunstvollen Residenzen Europas — wir präsentieren Textilien, die das Erbe generationenübergreifender Kunstfertigkeit, Ruhe und kultureller Tiefe verkörpern."
+    },
+    "featured": {
+      "title": "Ausgewählte Werkstücke",
+      "subtitle": "Für Kenner und Sammler kuratiert"
+    },
+    "craftsmanship": {
+      "title": "Die Kunst der Zeit",
+      "text": "In Handarbeit nach jahrhundertealten Techniken gefertigt, die von Generation zu Generation weitergegeben wurden. Jedes Textil verkörpert 2 bis 4 Wochen hingebungsvoller Handwerkskunst.",
+      "highlight_1": "Reines Pashmina",
+      "highlight_2": "Handstickerei",
+      "highlight_3": "Natürliche Farben"
+    }
+  },
+  "heritage": {
+    "hero": {
+      "title": "Ein Erbe der Exzellenz",
+      "subtitle": "Vom Kaschmirtal in die Welt"
+    },
+    "history": {
+      "title": "Jahrhunderte der Meisterschaft",
+      "text": "Die Kunst der kaschmirischen Textilien blickt auf eine Geschichte zurück, die bis ins 15. Jahrhundert reicht, als persische Meister ihre Expertise in die Region brachten. Im Laufe der Jahrhunderte verfeinerten einheimische Handwerker diese Techniken und schufen eine einzigartige Synthese, die weltweit für ihre außergewöhnliche Qualität und ihren künstlerischen Rang geschätzt wird."
+    },
+    "handloom": {
+      "title": "Die Tradition des Handwebstuhls",
+      "text": "Unsere Handwerker arbeiten auf traditionellen Webstühlen und bewahren Techniken, die seit Generationen unverändert geblieben sind. Dieser bewusste, langsame Prozess garantiert, dass jedes Werkstück die Seele seines Schöpfers trägt."
+    },
+    "export": {
+      "title": "Internationale Exzellenz",
+      "text": "Kaschmir-Textilien zierten die königlichen Höfe und die anspruchsvollsten Residenzen in ganz Europa und Asien. Heute setzen wir diese Tradition fort und bringen handwerkliche Exzellenz in Exportqualität zu Sammlern weltweit."
+    }
+  },
+  "collection": {
+    "title": "Die Kollektion",
+    "subtitle": "Zeitlose Eleganz für den modernen Sammler",
+    "filter_all": "Alle",
+    "filter_handloom": "Handloom-Klassiker",
+    "categories": {
+      "shawls": "Umhänge",
+      "stoles": "Schals",
+      "pashmina": "Pashmina",
+      "limited": "Limitierte Auflage"
+    },
+    "view_details": "Details ansehen"
+  },
+  "product": {
+    "title": "Kaiserwahl-Umhänge",
+    "fabric": "Material & Webtechnik",
+    "fabric_details": "Reine Pashmina-Wolle, handgewebt auf traditionellen Webstühlen. Die aufwendige Sozni-Stickerei umfasst 60 bis 80 Stiche pro Quadratzentimeter.",
+    "origin": "Provenienz",
+    "origin_details": "Entstanden im historischen Handwerkerviertel von Srinagar, wo unser Meisterhandwerker seit 45 Jahren sein Handwerk pflegt.",
+    "care": "Pflegehinweise",
+    "care_details": "Nur chemische Reinigung. Kühl und trocken lagern, vor direkter Sonneneinstrahlung geschützt. Nur mit sauberen Händen behandeln, um die natürlichen Öle zu bewahren.",
+    "request_details": "Details anfordern",
+    "enquire": "Anfrage senden"
+  },
+  "artisans": {
+    "title": "Die Hände hinter dem Werk",
+    "subtitle": "Wo Tradition auf Hingabe trifft",
+    "artisan_1": {
+      "name": "Mohammad Yusuf",
+      "years": "Meisterhandwerker, 45 Jahre",
+      "quote": "Jeder Faden hat eine Geschichte. Jeder Stich trägt das Wissen unzähliger Generationen."
+    },
+    "artisan_2": {
+      "name": "Fatima Bano",
+      "years": "Stickkünstlerin, 32 Jahre",
+      "quote": "Wenn ich arbeite, arbeitet meine Großmutter durch mich. So bewahren wir unsere Kultur für die Nachwelt."
+    },
+    "process": {
+      "title": "Der Prozess",
+      "step_1": "Spinnen: Handspinnen von Rohwolle zu feinen Garnen",
+      "step_2": "Färben: Verwendung natürlicher Farbstoffe aus Pflanzen und Mineralien",
+      "step_3": "Weben: Handweben über mehrere Wochen",
+      "step_4": "Stickerei: Aufwendige Sozni- oder Kani-Arbeit"
+    }
+  },
+  "contact": {
+    "title": "Kontakt aufnehmen",
+    "subtitle": "Für Anfragen und private Besichtigungen",
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "message": "Nachricht",
+      "submit": "Anfrage senden"
+    },
+    "contact_info": {
+      "email": "info@kashmirshawls.de",
+      "whatsapp": "+49 30 123456789",
+      "location": "Berlin, Deutschland"
+    },
+    "success": "Vielen Dank für Ihre Anfrage. Wir werden uns innerhalb von 24 Stunden bei Ihnen melden."
+  }
+}
